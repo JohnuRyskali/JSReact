@@ -38,11 +38,22 @@ jobs:
           npm install
           npm run build
 
+      - name: Build Tiny Town Council
+        run: |
+          npm ci
+          npm run build
+        working-directory: AIProject
+        env:
+          GITHUB_PAGES: "true"
+          VITE_GITHUB_PAGES: "true"
+          VITE_API_BASE_URL: ${{ vars.TINY_TOWN_API_URL }}
+
       - name: Organize build output
         run: |
-          mkdir -p public_html/lab3 public_html/lab4
+          mkdir -p public_html/lab3 public_html/lab4 public_html/AIProject
           cp -r Lab3/lab3/dist/* public_html/lab3/
           cp -r Lab4/dist/* public_html/lab4/
+          cp -r AIProject/dist/* public_html/AIProject/
 
       # --- Загружаем собранный артефакт для Pages ---
       - name: Upload artifact
