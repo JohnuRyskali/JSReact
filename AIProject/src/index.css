@@ -1,0 +1,46 @@
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #23332f;
+  background: #f6f4ee;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f6f4ee;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #e6e9df;
+  background: #171d1a;
+}
+
+:root[data-theme="dark"] body {
+  background: #171d1a;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  color: #fffdf6;
+  background: #53766b;
+}
